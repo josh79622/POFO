@@ -1,0 +1,5 @@
+{
+  "name": "POFO",
+  "description": "A bilingual (English/Chinese) portfolio website with a home page, project listings, and details, plus a full-featured admin CMS for managing projects. Built with React, Tailwind, and LocalStorage (mocking Firestore).",
+  "requestFramePermissions": []
+}
